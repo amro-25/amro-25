@@ -35,16 +35,19 @@ The long-term aim is practical: AI applications that solve real problems.
 
 ### Tools
 
-Levels show where I am today, not where I'd like to be. They'll change as projects are published here.
+**Core**  
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
 
-| Area | Tools | Level |
-| :-- | :-- | :-- |
-| Language | <img src="assets/icons/python.svg" width="16" height="16" alt="">&nbsp;Python | Foundations |
-| Numerical computing and data | <img src="assets/icons/numpy.svg" width="16" height="16" alt="">&nbsp;NumPy &nbsp; <img src="assets/icons/pandas.svg" width="16" height="16" alt="">&nbsp;pandas | Learning |
-| Machine learning | <img src="assets/icons/scikitlearn.svg" width="16" height="16" alt="">&nbsp;scikit-learn | Learning |
-| Development | <img src="assets/icons/git.svg" width="16" height="16" alt="">&nbsp;Git &nbsp; <img src="assets/icons/github.svg" width="16" height="16" alt="">&nbsp;GitHub | Learning |
-| Containers | <img src="assets/icons/docker.svg" width="16" height="16" alt="">&nbsp;Docker | Started |
-| Serving and MLOps | <img src="assets/icons/fastapi.svg" width="16" height="16" alt="">&nbsp;FastAPI &nbsp; <img src="assets/icons/mlflow.svg" width="16" height="16" alt="">&nbsp;MLflow &nbsp; <img src="assets/icons/githubactions.svg" width="16" height="16" alt="">&nbsp;GitHub Actions | Planned |
+**ML and data · learning**  
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+
+**MLOps · started and next**  
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white" alt="MLflow"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions">
+
+**In my projects**  
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat&logo=google&logoColor=white" alt="MediaPipe"> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+
+Badges show what I use and what I'm learning, not mastery. They'll change as projects are published here.
 
 ### Projects
 
@@ -78,6 +81,13 @@ More projects will be added here as they're published.
 
 Right now my work sits in the first two stages.
 
+### GitHub stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=amro-25&theme=github-dark-blue&hide_border=true&background=0D1117">
+  <img alt="GitHub contribution streak for amro-25" src="https://streak-stats.demolab.com?user=amro-25&hide_border=true">
+</picture>
+
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/amro-osman-926410425) &nbsp;·&nbsp; [GitHub](https://github.com/amro-25)
+<a href="https://www.linkedin.com/in/amro-osman-926410425"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="https://github.com/amro-25"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
