@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Amro Osman — Machine Learning · AI Engineering · MLOps" src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/title-light.svg">
+  <img alt="Amro Osman — Machine Learning · AI Engineering · MLOps" src="assets/title-light.svg" width="100%">
 </picture>
 
 AI engineering student working toward ML engineering. I learn machine learning from the mathematics up, then work on turning that understanding into working code and, eventually, deployed systems.
