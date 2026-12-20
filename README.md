@@ -12,7 +12,7 @@ AI engineering student working toward ML engineering. I learn machine learning f
 
 ### About
 
-I'm studying AI and machine learning with the aim of becoming an AI/ML engineer. I try to learn each algorithm at three levels: the intuition, the mathematics, and an implementation. For linear regression, that means knowing how the weight *w* and bias *b* shape the prediction *ŷ = wx + b*, why gradient descent updates them the way it does, and how to write it in Python.
+I'm studying AI and machine learning with the aim of becoming an AI/ML engineer. I try to learn each algorithm at three levels: the intuition, the mathematics, and an implementation.
 
 Training a model is only part of the job. I'm also interested in what comes after: packaging, deploying and monitoring models so they keep working outside a notebook. That's what draws me to ML engineering and MLOps, and why I study tools like Docker alongside the theory.
 
